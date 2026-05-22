@@ -1,26 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Laravel 11</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+@extends('layouts.app')
+@section('title', 'Laravel 11 - Página de Inicio')
+   
+@push('css')
+    <style>
+        body {
+            background-color: #85db9d;
+        }
 
-</head>
-<body>
+    </style>
+@endpush     
+
+@push('css')
+    <style>
+       body 
+        {
+            color: #471ecf;
+        }
+    </style>
+@endpush  
+@section('content')
+
     <div class="max-w-4xl mx-auto px-4">
-        <h1>Bienvenido a la página de inicio</h1>
+        {{-- Aquí va el contenido de la página de inicio --}}
 
-        <x-alert type="info" class="mb-4">
-             <x-slot name="title">
-            Titulo 
-        </x-slot>
-            Contenido de la alerta
-        </x-alert>
+        <x-alert2 type="warning" class="mb-4">
+            <x-slot name="title">
+                ¡Atención!
+            </x-slot>
+            Este es un mensaje de advertencia.
+        </x-alert2>
 
         <p>Hola mundo</p>
-
     </div>
-</body>
-</html>
+@endsection
